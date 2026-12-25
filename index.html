@@ -237,20 +237,64 @@
         </article>
       </div>
     </section>
-
-    <!-- RADAR DE NOTICIAS (se automatizará en el Paso 3) -->
+    
+<!-- RADAR DE NOTICIAS -->
     <section id="radar">
       <div class="section-header">
         <h2>Radar de Telecomunicaciones Espaciales</h2>
-        <p>Resumen quincenal automatizado dividido en Descubrimientos, Noticias y Cursos/Eventos.</p>
+        <p id="radar-meta">Cargando resumen quincenal...</p>
       </div>
-      <div class="card">
-        <span class="card-meta">Automatización preparada</span>
-        <h3>Sección en construcción</h3>
-        <p>En el siguiente paso conectaremos GitHub Actions para que este bloque se rellene y actualice solo cada día 1 y 15 de cada mes.</p>
+
+      <div style="display:flex; gap:0.6rem; flex-wrap:wrap; margin-bottom:1.25rem;">
+        <button class="radar-tab btn primary" data-cat="descubrimientos" style="cursor:pointer;">Descubrimientos</button>
+        <button class="radar-tab btn" data-cat="noticias" style="cursor:pointer;">Noticias</button>
+        <button class="radar-tab btn" data-cat="cursos_eventos" style="cursor:pointer;">Cursos y Eventos</button>
       </div>
+
+      <div id="radar-list" class="grid"></div>
     </section>
 
+    <script>
+      let radarData = null;
+
+      function renderRadarCategory(cat) {
+        const list = document.getElementById("radar-list");
+        const items = radarData?.items?.[cat] || [];
+        if (!items.length) {
+          list.innerHTML = `<article class="card"><p>No se encontraron elementos en esta categoría en los últimos 15 días.</p></article>`;
+          return;
+        }
+        list.innerHTML = items.map(item => `
+          <article class="card">
+            <span class="card-meta">${item.region} · ${item.source} · ${item.date}</span>
+            <h3><a href="${item.link}" target="_blank" rel="noopener">${item.title}</a></h3>
+            <p>${item.summary}...</p>
+          </article>
+        `).join("");
+      }
+
+      document.querySelectorAll(".radar-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".radar-tab").forEach(b => b.classList.remove("primary"));
+          btn.classList.add("primary");
+          renderRadarCategory(btn.dataset.cat);
+        });
+      });
+
+      fetch("data/radar.json")
+        .then(r => r.json())
+        .then(data => {
+          radarData = data;
+          document.getElementById("radar-meta").textContent =
+            `Actualizado: ${data.updated_at} (${data.period})`;
+          renderRadarCategory("descubrimientos");
+        })
+        .catch(() => {
+          document.getElementById("radar-meta").textContent =
+            "Aún no se ha generado el primer resumen. Ejecuta la Action en GitHub.";
+        });
+    </script>
+    
     <!-- ARTÍCULOS PROPIOS (se ampliará en el Paso 4) -->
     <section id="articulos">
       <div class="section-header">
