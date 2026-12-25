@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Marcos Pérez | Telecomunicaciones Espaciales</title>
+  <title>Espacio y Telecomunicaciones | Marcos Pérez</title>
   <style>
     :root {
       --bg: #0b1120;
@@ -33,7 +33,7 @@
       padding: 0 1.25rem;
     }
 
-    /* Navegación */
+    /* Navigation */
     header {
       border-bottom: 1px solid var(--border);
       background: rgba(11, 17, 32, 0.9);
@@ -70,7 +70,7 @@
     .nav-links a { color: var(--muted); }
     .nav-links a:hover { color: var(--text); text-decoration: none; }
 
-    /* Hero / Presentación */
+    /* Hero */
     .hero {
       padding: 4.5rem 0 3.5rem;
       border-bottom: 1px solid var(--border);
@@ -112,6 +112,7 @@
       border: 1px solid var(--border);
       color: var(--text);
       background: var(--surface);
+      cursor: pointer;
     }
 
     .btn.primary {
@@ -122,7 +123,7 @@
 
     .btn:hover { opacity: 0.9; text-decoration: none; }
 
-    /* Secciones */
+    /* Sections */
     section {
       padding: 3.5rem 0;
       border-bottom: 1px solid var(--border);
@@ -132,7 +133,7 @@
     .section-header h2 { font-size: 1.6rem; margin-bottom: 0.35rem; }
     .section-header p { color: var(--muted); font-size: 0.98rem; }
 
-    /* Tarjetas en cuadrícula */
+    /* Cards Grid */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
@@ -160,17 +161,7 @@
     .card h3 { font-size: 1.12rem; line-height: 1.35; }
     .card p { color: var(--muted); font-size: 0.94rem; flex-grow: 1; }
 
-    .status {
-      display: inline-block;
-      font-size: 0.75rem;
-      padding: 0.2rem 0.6rem;
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text);
-      align-self: flex-start;
-    }
-
-    /* Pie de página */
+    /* Footer */
     footer {
       padding: 2.5rem 0;
       color: var(--muted);
@@ -189,10 +180,8 @@
       <nav>
         <a href="#" class="brand">Marcos Pérez <span>· Space</span></a>
         <div class="nav-links">
-          <a href="#proyectos">Proyectos</a>
           <a href="#radar">Radar</a>
-          <a href="#articulos">Artículos</a>
-          <a href="#contacto">Contacto</a>
+          <a href="#contacto">Contact</a>
         </div>
       </nav>
     </div>
@@ -200,123 +189,42 @@
 
   <main class="container">
 
-    <!-- PRESENTACIÓN -->
+    <!-- HERO -->
     <section class="hero">
-      <span class="badge">Telecomunicaciones Espaciales</span>
-      <h1>Espacio, conectividad y proyectos en órbita.</h1>
+      <span class="badge">Space Telecommunications</span>
+      <h1>Espacio y Telecomunicaciones</h1>
       <p>
-        Bienvenido a mi espacio personal. Aquí recopilo proyectos en curso, análisis propios
-        y un seguimiento quincenal de novedades sobre comunicaciones espaciales, espectro,
-        constelaciones y estándares (UE / EE. UU.).
+        Personal hub featuring a bi-weekly radar on space communications, spectrum,
+        constellations, and standards across Europe, the US, and Spain.
       </p>
       <div class="btn-row">
-        <a href="#proyectos" class="btn primary">Ver proyectos</a>
-        <a href="#radar" class="btn">Ir al Radar Espacial</a>
+        <a href="#radar" class="btn primary">Go Space Radar</a>
       </div>
     </section>
 
-    <!-- PROYECTOS -->
-    <section id="proyectos">
-      <div class="section-header">
-        <h2>Proyectos</h2>
-        <p>Iniciativas, pruebas técnicas y herramientas en las que estoy trabajando.</p>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <span class="card-meta">Automatización · Datos</span>
-          <h3>Radar Quincenal de Telecomunicaciones</h3>
-          <p>Recopilación automática cada 15 días de fuentes europeas y estadounidenses (ESA, EUSPA, SpaceNews, Payload, Via Satellite, Infoespacial) clasificada por categoría.</p>
-          <span class="status">En integración (Paso 3)</span>
-        </article>
-
-        <article class="card">
-          <span class="card-meta">Publicación · Análisis</span>
-          <h3>Cuaderno de Notas Propias</h3>
-          <p>Espacio dedicado a artículos técnicos propios sobre gestión de espectro, interoperabilidad, conectividad segura y tendencias del sector espacial.</p>
-          <span class="status">Próximamente (Paso 4)</span>
-        </article>
-      </div>
-    </section>
-    
-<!-- RADAR DE NOTICIAS -->
+    <!-- SPACE RADAR -->
     <section id="radar">
       <div class="section-header">
-        <h2>Radar de Telecomunicaciones Espaciales</h2>
-        <p id="radar-meta">Cargando resumen quincenal...</p>
+        <h2>Space Radar</h2>
+        <p id="radar-meta">Loading bi-weekly summary...</p>
       </div>
 
       <div style="display:flex; gap:0.6rem; flex-wrap:wrap; margin-bottom:1.25rem;">
-        <button class="radar-tab btn primary" data-cat="descubrimientos" style="cursor:pointer;">Descubrimientos</button>
-        <button class="radar-tab btn" data-cat="noticias" style="cursor:pointer;">Noticias</button>
-        <button class="radar-tab btn" data-cat="cursos_eventos" style="cursor:pointer;">Cursos y Eventos</button>
+        <button class="radar-tab btn primary" data-cat="noticias">News</button>
+        <button class="radar-tab btn" data-cat="eventos">Events</button>
       </div>
 
       <div id="radar-list" class="grid"></div>
     </section>
 
-    <script>
-      let radarData = null;
-
-      function renderRadarCategory(cat) {
-        const list = document.getElementById("radar-list");
-        const items = radarData?.items?.[cat] || [];
-        if (!items.length) {
-          list.innerHTML = `<article class="card"><p>No se encontraron elementos en esta categoría en los últimos 15 días.</p></article>`;
-          return;
-        }
-        list.innerHTML = items.map(item => `
-          <article class="card">
-            <span class="card-meta">${item.region} · ${item.source} · ${item.date}</span>
-            <h3><a href="${item.link}" target="_blank" rel="noopener">${item.title}</a></h3>
-            <p>${item.summary}...</p>
-          </article>
-        `).join("");
-      }
-
-      document.querySelectorAll(".radar-tab").forEach(btn => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".radar-tab").forEach(b => b.classList.remove("primary"));
-          btn.classList.add("primary");
-          renderRadarCategory(btn.dataset.cat);
-        });
-      });
-
-      fetch("data/radar.json")
-        .then(r => r.json())
-        .then(data => {
-          radarData = data;
-          document.getElementById("radar-meta").textContent =
-            `Actualizado: ${data.updated_at} (${data.period})`;
-          renderRadarCategory("descubrimientos");
-        })
-        .catch(() => {
-          document.getElementById("radar-meta").textContent =
-            "Aún no se ha generado el primer resumen. Ejecuta la Action en GitHub.";
-        });
-    </script>
-    
-    <!-- ARTÍCULOS PROPIOS (se ampliará en el Paso 4) -->
-    <section id="articulos">
-      <div class="section-header">
-        <h2>Artículos y Noticias Propias</h2>
-        <p>Publicaciones, opiniones y resúmenes elaborados directamente por mí.</p>
-      </div>
-      <div class="card">
-        <span class="card-meta">Próximamente</span>
-        <h3>Primera publicación pendiente</h3>
-        <p>Cuando activemos esta sección podrás añadir tus propias entradas fácilmente desde GitHub.</p>
-      </div>
-    </section>
-
-    <!-- CONTACTO -->
+    <!-- CONTACT -->
     <section id="contacto">
       <div class="section-header">
-        <h2>Contacto</h2>
-        <p>Puedes encontrarme o seguir los cambios de esta web en los siguientes enlaces.</p>
+        <h2>Contact</h2>
+        <p>Feel free to reach out via email.</p>
       </div>
       <div class="btn-row">
-        <a href="https://github.com/MarcosPerez-Space" target="_blank" rel="noopener" class="btn">GitHub</a>
-        <a href="mailto:tu-correo@ejemplo.com" class="btn">Correo electrónico</a>
+        <a href="mailto:marcos.perez@aee.gob.es" class="btn">marcos.perez@aee.gob.es</a>
       </div>
     </section>
 
@@ -324,8 +232,49 @@
 
   <footer class="container">
     <span>© 2026 Marcos Pérez · Space</span>
-    <span>Alojado gratuitamente en GitHub Pages</span>
+    <span>Hosted on GitHub Pages</span>
   </footer>
+
+  <script>
+    let radarData = null;
+
+    function renderRadarCategory(cat) {
+      const list = document.getElementById("radar-list");
+      const items = radarData?.items?.[cat] || [];
+      if (!items.length) {
+        list.innerHTML = `<article class="card"><p>No items found in this category for the last 15 days.</p></article>`;
+        return;
+      }
+      list.innerHTML = items.map(item => `
+        <article class="card">
+          <span class="card-meta">${item.region} · ${item.source} · ${item.date}</span>
+          <h3><a href="${item.link}" target="_blank" rel="noopener">${item.title}</a></h3>
+          <p>${item.summary}...</p>
+        </article>
+      `).join("");
+    }
+
+    document.querySelectorAll(".radar-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".radar-tab").forEach(b => b.classList.remove("primary"));
+        btn.classList.add("primary");
+        renderRadarCategory(btn.dataset.cat);
+      });
+    });
+
+    fetch("data/radar.json")
+      .then(r => r.json())
+      .then(data => {
+        radarData = data;
+        document.getElementById("radar-meta").textContent =
+          `Updated: ${data.updated_at} (Last 15 days)`;
+        renderRadarCategory("noticias");
+      })
+      .catch(() => {
+        document.getElementById("radar-meta").textContent =
+          "First summary not generated yet. Run the GitHub Action.";
+      });
+  </script>
 
 </body>
 </html>
