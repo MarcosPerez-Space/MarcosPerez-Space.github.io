@@ -336,7 +336,7 @@
       .then(data => {
         radarData = data;
         document.getElementById("radar-meta").textContent =
-          `Updated: ${data.updated_at} (${data.period})`;
+          `Updated: ${data.updated_at.split(" ")[0]}`;
         populateYears();
         renderRadar();
       })
