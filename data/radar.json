@@ -1,19 +1,31 @@
 {
-  "updated_at": "2026-12-25 11:44 UTC",
-  "period": "Last 15 days",
+  "updated_at": "2026-12-25 16:11 UTC",
+  "period": "Archive (bi-weekly updates)",
   "stats": {
-    "noticias": 20,
+    "noticias": 47,
     "eventos": 2
   },
   "items": {
     "noticias": [
+      {
+        "title": "Top 5 of 2026: Lunar",
+        "summary": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and videos to satisfy even the biggest space nerds. The post Top ",
+        "link": "https://payloadspace.com/top-5-of-2026-lunar/",
+        "source": "Payload Space",
+        "region": "US",
+        "date": "2026-12-25",
+        "year": "2026",
+        "month": "12"
+      },
       {
         "title": "Top 5 of 2026: National Security",
         "summary": "From Golden Dome to dogfighting in space to international actors ensuring they’re protected in orbit, here are some of our top national security stories of the year. The post Top 5 of 2026: National Security appeared fir",
         "link": "https://payloadspace.com/top-5-of-2026-national-security/",
         "source": "Payload Space",
         "region": "US",
-        "date": "2026-12-24"
+        "date": "2026-12-24",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "EUSPA/OP/06/26 Provision of technical and business support for space downstream market development",
@@ -21,7 +33,9 @@
         "link": "https://www.euspa.europa.eu/opportunities/procurement-grants/procurements/euspaop0626-provision-technical-and-business-support",
         "source": "EUSPA Newsroom",
         "region": "EU",
-        "date": "2026-12-23"
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "2026 Wrapped: Funding Boom",
@@ -29,7 +43,9 @@
         "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
         "source": "Payload Space",
         "region": "US",
-        "date": "2026-12-23"
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "Spaceport Cornwall Signs MoU With GAIA Aerospace on Valkyrie Air-Launch Rocket",
@@ -37,7 +53,9 @@
         "link": "https://spacewatch.global/2026/12/spaceport-cornwall-signs-mou-with-gaia-aerospace-on-valkyrie-air-launch-rocket/",
         "source": "SpaceWatch.Global",
         "region": "EU",
-        "date": "2026-12-23"
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "Voyager Secures $160 Million NASA Contract for Lunar Infrastructure Mission",
@@ -45,7 +63,9 @@
         "link": "https://spacewatch.global/2026/12/voyager-secures-160-million-nasa-contract-for-lunar-infrastructure-mission/",
         "source": "SpaceWatch.Global",
         "region": "EU",
-        "date": "2026-12-23"
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "SpaceX Successfully Recovers Both Starship Stages in Landmark Flight 16",
@@ -53,7 +73,9 @@
         "link": "https://spacewatch.global/2026/12/spacex-successfully-recovers-both-starship-stages-in-landmark-flight-16/",
         "source": "SpaceWatch.Global",
         "region": "EU",
-        "date": "2026-12-23"
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "Erin Carper Appointed as First Space Force Portfolio Acquisition Executive for SATCOM and PNT",
@@ -61,7 +83,9 @@
         "link": "https://www.satellitetoday.com/government-military/2026/12/23/erin-carper-appointed-as-first-space-force-portfolio-acquisition-executive-for-satcom-and-pnt/",
         "source": "Via Satellite",
         "region": "US/Global",
-        "date": "2026-12-23"
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "Rocket Lab Launches LOXSAT Mission for NASA",
@@ -69,7 +93,9 @@
         "link": "https://www.satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa/",
         "source": "Via Satellite",
         "region": "US/Global",
-        "date": "2026-12-23"
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "SpaceX Confirms It Slowed Ukraine’s Starlink Access",
@@ -77,7 +103,19 @@
         "link": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
         "source": "Via Satellite",
         "region": "US/Global",
-        "date": "2026-12-23"
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Christmas in Low Earth Orbit",
+        "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption &#8221; It&#8217;s beginning to look a lot like Christmas in low Earth orbit&#8230;.&#8221; International Space Station crews have marke",
+        "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+        "source": "NASA",
+        "region": "US",
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "EUSPA 2026 Wrapped",
@@ -85,7 +123,9 @@
         "link": "https://www.euspa.europa.eu/videos/euspa-2026-wrapped",
         "source": "EUSPA Newsroom",
         "region": "EU",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "Italian startup Space Industries maps growth plans for new factory",
@@ -93,7 +133,9 @@
         "link": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
         "source": "SpaceNews",
         "region": "US",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
@@ -101,7 +143,9 @@
         "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
         "source": "SpaceNews",
         "region": "US",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -109,7 +153,9 @@
         "link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
         "source": "Payload Space",
         "region": "US",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
@@ -117,7 +163,9 @@
         "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
         "source": "Payload Space",
         "region": "US",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "2026 Wrapped: Launch Crunch",
@@ -125,7 +173,9 @@
         "link": "https://payloadspace.com/2026-wrapped-launch-crunch/",
         "source": "Payload Space",
         "region": "US",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "#SpaceWatchGL Analysis: Cislunar – An Old Adjective, a New Geopolitical Frontier",
@@ -133,7 +183,9 @@
         "link": "https://spacewatch.global/2026/12/spacewatchgl-analysis-cislunar-an-old-adjective-a-new-geopolitical-frontier/",
         "source": "SpaceWatch.Global",
         "region": "EU",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "US Revises ITAR Controls to Ease International Access to Commercial Space Technologies",
@@ -141,7 +193,9 @@
         "link": "https://spacewatch.global/2026/12/us-revises-itar-controls-to-ease-international-access-to-commercial-space-technologies/",
         "source": "SpaceWatch.Global",
         "region": "EU",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "AT&T, T-Mobile and Verizon JV Selects AST SpaceMobile as First Satellite Partner",
@@ -149,7 +203,9 @@
         "link": "https://spacewatch.global/2026/12/att-t-mobile-and-verizon-jv-selects-ast-spacemobile-as-first-satellite-partner/",
         "source": "SpaceWatch.Global",
         "region": "EU",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "Gilmour Space Secures Approvals for First Hypersonic Test Flight",
@@ -157,7 +213,9 @@
         "link": "https://spacewatch.global/2026/12/gilmour-space-secures-approvals-for-first-hypersonic-test-flight/",
         "source": "SpaceWatch.Global",
         "region": "EU",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "Seraphim Adds Nvidia to Seraphim New Space Index",
@@ -165,7 +223,259 @@
         "link": "https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/",
         "source": "Via Satellite",
         "region": "US/Global",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+        "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is t",
+        "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+        "source": "NASA",
+        "region": "US",
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+        "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of t",
+        "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+        "source": "NASA",
+        "region": "US",
+        "date": "2026-12-22",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "2026 – Bringing the value of EU Space down to Earth",
+        "summary": "In 2026, EUSPA advanced the European Union’s space capabilities, strengthening security, resilience and strategic autonomy while bringing satellite technology closer to everyday users.",
+        "link": "https://www.euspa.europa.eu/newsroom-events/news/2026-bringing-value-eu-space-down-earth",
+        "source": "EUSPA Newsroom",
+        "region": "EU",
+        "date": "2026-12-21",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "#SpaceWatchGL Opinion: Europe’s Space Industry and the War of Discouragement",
+        "summary": "Written by Gilles Rabin. Four American accelerations in finance, military strategy, technology and regulation are reshaping the global space industry. Gilles Rabin examines Europe's widening industrial gap, its fragmente",
+        "link": "https://spacewatch.global/2026/12/spacewatchgl-opinion-europes-space-industry-and-the-war-of-discouragement/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-21",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "ThinkOrbital Proposes Autonomous Orbital Shipyard for Large-Scale Space Manufacturing",
+        "summary": "NASA has selected ThinkOrbital's ThinkPlatform concept for a Phase II study under its Innovative Advanced Concepts (NIAC) program. Led by Dakota Labine, the project proposes an autonomous orbital facility, known as a Spa",
+        "link": "https://spacewatch.global/2026/12/thinkorbital-proposes-autonomous-orbital-shipyard-for-large-scale-space-manufacturing/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-21",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Arianespace Reschedules Ariane 6 Launch of Europe’s MetOp-SG-B1 Weather Satellite",
+        "summary": "Arianespace has rescheduled the launch of its Ariane 6 rocket carrying Europe's MetOp-SG-B1 meteorological satellite to December 21, following unfavorable high-altitude wind conditions at Europe's Spaceport in Kourou, Fr",
+        "link": "https://spacewatch.global/2026/12/arianespace-reschedules-ariane-6-launch-of-europes-metop-sg-b1-weather-satellite/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-21",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Space Park Leicester’s Miniature Biological Laboratory Completes Seven-Month ISS Mission",
+        "summary": "A miniature biological laboratory developed by the University of Leicester at Space Park Leicester has returned to Earth after spending seven months aboard the ISS. The Fluorescent Deep Space Petri-Pod carried out an exp",
+        "link": "https://spacewatch.global/2026/12/space-park-leicesters-miniature-biological-laboratory-completes-seven-month-iss-mission/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-21",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch",
+        "summary": "SpaceX caught both the Starship Super Heavy booster and the Starship upper stage for the first time on Tuesday, in a milestone the company called the “holy grail” of rocketry. [&#8230;] The post SpaceX Achieves Historic,",
+        "link": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
+        "source": "Via Satellite",
+        "region": "US/Global",
+        "date": "2026-12-21",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Telco JV Signs First Satellite D2D Partnership With AST SpaceMoble",
+        "summary": "The telco joint venture between AT&#38;T, T-Mobile, and Verizon signed its first direct-to-device partnership with AST SpaceMobile, calling it a first step and a proof point toward the JV’s vision [&#8230;] The post Telc",
+        "link": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/",
+        "source": "Via Satellite",
+        "region": "US/Global",
+        "date": "2026-12-21",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "qBeam Details SDA-Compliant Space-to-Ground Optical Modem",
+        "summary": "Optical communications tech company qBeam has released a space-to-ground optical modem designed for optical ground stations, compliant with the Space Development Agency’s (SDA) optical standard. The product, released in ",
+        "link": "https://www.satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem/",
+        "source": "Via Satellite",
+        "region": "US/Global",
+        "date": "2026-12-21",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "EU Space Security Accreditation Board elects new leadership",
+        "summary": "Raffaele Iovino elected Chair of the EU Space Security Accreditation Board by all the representatives of the EU Member States.",
+        "link": "https://www.euspa.europa.eu/newsroom-events/news/eu-space-security-accreditation-board-elects-new-leadership",
+        "source": "EUSPA Newsroom",
+        "region": "EU",
+        "date": "2026-12-18",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’",
+        "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American peopl",
+        "link": "https://payloadspace.com/life-excerpt-isaacman-is-not-here-to-burn-it-all-down/",
+        "source": "Payload Space",
+        "region": "US",
+        "date": "2026-12-18",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
+        "summary": "“At every turn, NTIA has moved the goalposts to favor SpaceX—by rewriting the rules, delaying the program, and most recently, coercing states into meeting the demands of one company,” the letter says. The post Democrats ",
+        "link": "https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/",
+        "source": "Payload Space",
+        "region": "US",
+        "date": "2026-12-18",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "#SpaceWatchGL GRAY SPACE – 2026 Wrap-Up: Space Weaponisation – Crossing the Doctrinal Rubicon",
+        "summary": "Written by Christophe Bosquillon. 2026 marked a turning point in space security doctrine. Christophe Bosquillon examines the strategic and industrial consequences of space weaponisation and Europe's challenge of translat",
+        "link": "https://spacewatch.global/2026/12/spacewatchgl-gray-space-2026-wrap-up-space-weaponisation-crossing-the-doctrinal-rubicon/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-18",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "#SpaceWatchGL Analysis: ESA Council Adds €177 Million for Resilience as Warsaw Centre Takes Shape",
+        "summary": "Two days after the Rome ministerial, ESA's Council approved a €7.9 billion budget for 2027, below this year's level, while Member States added €177 million for resilience. The agency also set an autumn 2027 opening for i",
+        "link": "https://spacewatch.global/2026/12/spacewatchgl-analysis-esa-council-adds-e177-million-for-resilience-as-warsaw-centre-takes-shape/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-18",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Cerberus Completes Acquisition of Airbus’ U.S. Space Systems Business, Launches Republic Space",
+        "summary": "Cerberus Capital Management has completed its acquisition of the U.S. Space Systems business of Airbus U.S. Space &#38; Defense, which will now operate as Republic Space. Announced on December 17, 2026, the transaction e",
+        "link": "https://spacewatch.global/2026/12/cerberus-completes-acquisition-of-airbus-u-s-space-systems-business-launches-republic-space/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-18",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Germany Contracts Airbus to Develop Two Satellites for Space-Based Missile Detection",
+        "summary": "The German Armed Forces has awarded Airbus Defence and Space a contract to develop two satellites for detecting ballistic missile launches from orbit. The spacecraft will form part of Germany's Satellite Based Missile De",
+        "link": "https://spacewatch.global/2026/12/germany-contracts-airbus-to-develop-two-satellites-for-space-based-missile-detection/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-18",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Southern Launch Secures Key Approval for Australia’s Orbital Launch Ambitions",
+        "summary": "Australian space infrastructure company Southern Launch has received a key regulatory approval to proceed with plans for permanent orbital launch operations at its proposed Whalers Way Orbital Launch Complex on the Eyre ",
+        "link": "https://spacewatch.global/2026/12/southern-launch-secures-key-approval-for-australias-orbital-launch-ambitions/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-18",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "SWISSto12 and Novaspace Explore What’s Next For Satcoms in Latest White Paper",
+        "summary": "Swiss GEO and satcomms specialists SWISSto12 teamed up with Novaspace to describe their vision of the future of satellite communications.",
+        "link": "https://spacewatch.global/2026/12/swissto12-and-novaspace-explore-whats-next-for-satcoms-in-latest-white-paper/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-18",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Using space to fix the weather forecast with Rei Goffer",
+        "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weathe",
+        "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+        "source": "SpaceNews",
+        "region": "US",
+        "date": "2026-12-17",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Lore Space Raises $10M Pre-Seed for 2028 Mars Mission",
+        "summary": "Lore Space is challenging the notion that planetary exploration can’t be a commercial business. The post Lore Space Raises $10M Pre-Seed for 2028 Mars Mission appeared first on Payload.",
+        "link": "https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission/",
+        "source": "Payload Space",
+        "region": "US",
+        "date": "2026-12-17",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+        "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific ob",
+        "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+        "source": "SpaceNews",
+        "region": "US",
+        "date": "2026-12-16",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+        "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational [&#8230;] Th",
+        "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+        "source": "SpaceNews",
+        "region": "US",
+        "date": "2026-12-16",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+        "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
+        "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+        "source": "SpaceNews",
+        "region": "US",
+        "date": "2026-12-16",
+        "year": "2026",
+        "month": "12"
+      },
+      {
+        "title": "What comes next for the Space Development Agency",
+        "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force [&#8230;] The post What comes next for the S",
+        "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+        "source": "SpaceNews",
+        "region": "US",
+        "date": "2026-12-12",
+        "year": "2026",
+        "month": "12"
       }
     ],
     "eventos": [
@@ -175,7 +485,9 @@
         "link": "https://spacewatch.global/2026/12/spacewatchgl-conference-review-nse-2026-rome-consolidates-its-position-as-a-space-economy-convening-platform/",
         "source": "SpaceWatch.Global",
         "region": "EU",
-        "date": "2026-12-23"
+        "date": "2026-12-23",
+        "year": "2026",
+        "month": "12"
       },
       {
         "title": "A new test for Space Force acquisition",
@@ -183,7 +495,9 @@
         "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
         "source": "SpaceNews",
         "region": "US",
-        "date": "2026-12-10"
+        "date": "2026-12-10",
+        "year": "2026",
+        "month": "12"
       }
     ]
   }
