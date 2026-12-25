@@ -1,110 +1,11 @@
 {
-  "updated_at": "2026-12-25 11:06 UTC",
-  "period": "Últimos 15 días",
+  "updated_at": "2026-12-25 11:25 UTC",
+  "period": "Last 15 days",
   "stats": {
-    "descubrimientos": 12,
-    "noticias": 15,
-    "cursos_eventos": 2
+    "noticias": 20,
+    "eventos": 2
   },
   "items": {
-    "descubrimientos": [
-      {
-        "title": "Spaceport Cornwall Signs MoU With GAIA Aerospace on Valkyrie Air-Launch Rocket",
-        "summary": "Spaceport Cornwall has signed a memorandum of understanding with German aerospace company GAIA Aerospace to explore opportunities to support flight testing and future operations of its Valkyrie air-launch rocket at Cornw",
-        "link": "https://spacewatch.global/2026/12/spaceport-cornwall-signs-mou-with-gaia-aerospace-on-valkyrie-air-launch-rocket/",
-        "source": "SpaceWatch.Global",
-        "region": "EU",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Voyager Secures $160 Million NASA Contract for Lunar Infrastructure Mission",
-        "summary": "Voyager Technologies has secured an approximately $160 million NASA contract to deliver a lunar infrastructure demonstration to the Moon's South Pole region by 2029, supporting the agency's plans to establish a sustained",
-        "link": "https://spacewatch.global/2026/12/voyager-secures-160-million-nasa-contract-for-lunar-infrastructure-mission/",
-        "source": "SpaceWatch.Global",
-        "region": "EU",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "SpaceX Successfully Recovers Both Starship Stages in Landmark Flight 16",
-        "summary": "SpaceX has completed the 16th test flight of its Starship launch system, successfully recovering both the Super Heavy booster and Starship upper stage in a single mission for the first time. The mission launched from the",
-        "link": "https://spacewatch.global/2026/12/spacex-successfully-recovers-both-starship-stages-in-landmark-flight-16/",
-        "source": "SpaceWatch.Global",
-        "region": "EU",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Rocket Lab Launches LOXSAT Mission for NASA",
-        "summary": "Rocket Lab launched the LOXSAT mission for NASA on Dec. 23 — a mission that uses Rocket Lab’s Photon spacecraft. The LOXSAT mission stands for Liquid Oxygen Flight Demonstration. It [&#8230;] The post Rocket Lab Launches",
-        "link": "https://www.satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa/",
-        "source": "Via Satellite",
-        "region": "US/Global",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
-        "summary": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first ",
-        "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
-        "source": "Payload Space",
-        "region": "US",
-        "date": "2026-12-22"
-      },
-      {
-        "title": "Gilmour Space Secures Approvals for First Hypersonic Test Flight",
-        "summary": "Gilmour Space Technologies has secured regulatory approval for its first hypersonic suborbital test flight, clearing the way for the company to attempt its Hyperflight-1 mission from Bowen Orbital Spaceport in North Quee",
-        "link": "https://spacewatch.global/2026/12/gilmour-space-secures-approvals-for-first-hypersonic-test-flight/",
-        "source": "SpaceWatch.Global",
-        "region": "EU",
-        "date": "2026-12-22"
-      },
-      {
-        "title": "Voyager to Deliver NASA Mission to Moon Base Under $160M Award",
-        "summary": "NASA awarded Voyager Technologies a $160 million contract on Dec. 21 to deliver a lunar demonstration to the Moon Base in a mission planned for 2029. In the mission, Voyager [&#8230;] The post Voyager to Deliver NASA Mis",
-        "link": "https://www.satellitetoday.com/government-military/2026/12/22/voyager-to-deliver-nasa-mission-to-moon-base-under-160m-award/",
-        "source": "Via Satellite",
-        "region": "US/Global",
-        "date": "2026-12-22"
-      },
-      {
-        "title": "ThinkOrbital Proposes Autonomous Orbital Shipyard for Large-Scale Space Manufacturing",
-        "summary": "NASA has selected ThinkOrbital's ThinkPlatform concept for a Phase II study under its Innovative Advanced Concepts (NIAC) program. Led by Dakota Labine, the project proposes an autonomous orbital facility, known as a Spa",
-        "link": "https://spacewatch.global/2026/12/thinkorbital-proposes-autonomous-orbital-shipyard-for-large-scale-space-manufacturing/",
-        "source": "SpaceWatch.Global",
-        "region": "EU",
-        "date": "2026-12-21"
-      },
-      {
-        "title": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch",
-        "summary": "SpaceX caught both the Starship Super Heavy booster and the Starship upper stage for the first time on Tuesday, in a milestone the company called the “holy grail” of rocketry. [&#8230;] The post SpaceX Achieves Historic,",
-        "link": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
-        "source": "Via Satellite",
-        "region": "US/Global",
-        "date": "2026-12-21"
-      },
-      {
-        "title": "Telco JV Signs First Satellite D2D Partnership With AST SpaceMoble",
-        "summary": "The telco joint venture between AT&#38;T, T-Mobile, and Verizon signed its first direct-to-device partnership with AST SpaceMobile, calling it a first step and a proof point toward the JV’s vision [&#8230;] The post Telc",
-        "link": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/",
-        "source": "Via Satellite",
-        "region": "US/Global",
-        "date": "2026-12-21"
-      },
-      {
-        "title": "qBeam Details SDA-Compliant Space-to-Ground Optical Modem",
-        "summary": "Optical communications tech company qBeam has released a space-to-ground optical modem designed for optical ground stations, compliant with the Space Development Agency’s (SDA) optical standard. The product, released in ",
-        "link": "https://www.satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem/",
-        "source": "Via Satellite",
-        "region": "US/Global",
-        "date": "2026-12-21"
-      },
-      {
-        "title": "SWISSto12 and Novaspace Explore What’s Next For Satcoms in Latest White Paper",
-        "summary": "Swiss GEO and satcomms specialists SWISSto12 teamed up with Novaspace to describe their vision of the future of satellite communications.",
-        "link": "https://spacewatch.global/2026/12/swissto12-and-novaspace-explore-whats-next-for-satcoms-in-latest-white-paper/",
-        "source": "SpaceWatch.Global",
-        "region": "EU",
-        "date": "2026-12-18"
-      }
-    ],
     "noticias": [
       {
         "title": "Top 5 of 2026: National Security",
@@ -131,9 +32,41 @@
         "date": "2026-12-23"
       },
       {
+        "title": "Spaceport Cornwall Signs MoU With GAIA Aerospace on Valkyrie Air-Launch Rocket",
+        "summary": "Spaceport Cornwall has signed a memorandum of understanding with German aerospace company GAIA Aerospace to explore opportunities to support flight testing and future operations of its Valkyrie air-launch rocket at Cornw",
+        "link": "https://spacewatch.global/2026/12/spaceport-cornwall-signs-mou-with-gaia-aerospace-on-valkyrie-air-launch-rocket/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Voyager Secures $160 Million NASA Contract for Lunar Infrastructure Mission",
+        "summary": "Voyager Technologies has secured an approximately $160 million NASA contract to deliver a lunar infrastructure demonstration to the Moon's South Pole region by 2029, supporting the agency's plans to establish a sustained",
+        "link": "https://spacewatch.global/2026/12/voyager-secures-160-million-nasa-contract-for-lunar-infrastructure-mission/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "SpaceX Successfully Recovers Both Starship Stages in Landmark Flight 16",
+        "summary": "SpaceX has completed the 16th test flight of its Starship launch system, successfully recovering both the Super Heavy booster and Starship upper stage in a single mission for the first time. The mission launched from the",
+        "link": "https://spacewatch.global/2026/12/spacex-successfully-recovers-both-starship-stages-in-landmark-flight-16/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-23"
+      },
+      {
         "title": "Erin Carper Appointed as First Space Force Portfolio Acquisition Executive for SATCOM and PNT",
         "summary": "Space Systems Command announced the appointment of Erin Carper to the Senior Executive Service during a promotion ceremony at Los Angeles Air Force Base on Dec. 3, following her appointment [&#8230;] The post Erin Carper",
         "link": "https://www.satellitetoday.com/government-military/2026/12/23/erin-carper-appointed-as-first-space-force-portfolio-acquisition-executive-for-satcom-and-pnt/",
+        "source": "Via Satellite",
+        "region": "US/Global",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Rocket Lab Launches LOXSAT Mission for NASA",
+        "summary": "Rocket Lab launched the LOXSAT mission for NASA on Dec. 23 — a mission that uses Rocket Lab’s Photon spacecraft. The LOXSAT mission stands for Liquid Oxygen Flight Demonstration. It [&#8230;] The post Rocket Lab Launches",
+        "link": "https://www.satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa/",
         "source": "Via Satellite",
         "region": "US/Global",
         "date": "2026-12-23"
@@ -179,6 +112,14 @@
         "date": "2026-12-22"
       },
       {
+        "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
+        "summary": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first ",
+        "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
+        "source": "Payload Space",
+        "region": "US",
+        "date": "2026-12-22"
+      },
+      {
         "title": "2026 Wrapped: Launch Crunch",
         "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch ap",
         "link": "https://payloadspace.com/2026-wrapped-launch-crunch/",
@@ -211,23 +152,23 @@
         "date": "2026-12-22"
       },
       {
+        "title": "Gilmour Space Secures Approvals for First Hypersonic Test Flight",
+        "summary": "Gilmour Space Technologies has secured regulatory approval for its first hypersonic suborbital test flight, clearing the way for the company to attempt its Hyperflight-1 mission from Bowen Orbital Spaceport in North Quee",
+        "link": "https://spacewatch.global/2026/12/gilmour-space-secures-approvals-for-first-hypersonic-test-flight/",
+        "source": "SpaceWatch.Global",
+        "region": "EU",
+        "date": "2026-12-22"
+      },
+      {
         "title": "Seraphim Adds Nvidia to Seraphim New Space Index",
         "summary": "Seraphim Space added Nvidia to its New Space Index during its annual reconstitution of the index, calling it an indication of the “the convergence of artificial intelligence and orbital infrastructure.” [&#8230;] The pos",
         "link": "https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/",
         "source": "Via Satellite",
         "region": "US/Global",
         "date": "2026-12-22"
-      },
-      {
-        "title": "Via Satellite’s Essential Interviews of 2026",
-        "summary": "Via Satellite’s executive interviews provided an in-depth look into the biggest stories of the year. Here is a roundup of 10 of our best and most popular interviews of 2026 [&#8230;] The post Via Satellite’s Essential In",
-        "link": "https://www.satellitetoday.com/people/2026/12/22/via-satellites-essential-interviews-of-2026/",
-        "source": "Via Satellite",
-        "region": "US/Global",
-        "date": "2026-12-22"
       }
     ],
-    "cursos_eventos": [
+    "eventos": [
       {
         "title": "#SpaceWatchGL Conference Review: NSE 2026 – Rome Consolidates Its Position as a Space Economy Convening Platform",
         "summary": "Written by Markus Fritz. The eighth New Space Economy Expoforum in Rome brought together representatives from industry, European institutions and international partners. Markus Fritz reviews the conference, highlights It",
