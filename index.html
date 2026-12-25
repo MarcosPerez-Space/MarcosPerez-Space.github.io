@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Espacio y Telecomunicaciones | Marcos Pérez</title>
+  <title>Space and Communications</title>
   <style>
     :root {
       --bg: #0b1120;
@@ -45,21 +45,11 @@
 
     nav {
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
       height: 64px;
-      flex-wrap: wrap;
-      gap: 1rem;
+      gap: 1.25rem;
     }
-
-    .brand {
-      font-weight: 700;
-      font-size: 1.1rem;
-      color: var(--text);
-      letter-spacing: 0.3px;
-    }
-
-    .brand span { color: var(--accent); }
 
     .nav-links {
       display: flex;
@@ -123,6 +113,33 @@
 
     .btn:hover { opacity: 0.9; text-decoration: none; }
 
+    /* Archive filter controls */
+    .radar-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .filter-select {
+      padding: 0.55rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
     /* Sections */
     section {
       padding: 3.5rem 0;
@@ -178,7 +195,6 @@
   <header>
     <div class="container">
       <nav>
-        <a href="#" class="brand">Marcos Pérez <span>· Space</span></a>
         <div class="nav-links">
           <a href="#radar">Radar</a>
           <a href="#contacto">Contact</a>
@@ -192,10 +208,9 @@
     <!-- HERO -->
     <section class="hero">
       <span class="badge">Space Telecommunications</span>
-      <h1>Espacio y Telecomunicaciones</h1>
+      <h1>Space and Communications</h1>
       <p>
-        Personal hub featuring a bi-weekly radar on space communications, spectrum,
-        constellations, and standards across Europe, the US, and Spain.
+        Repository with information of interest in the field of space communications.
       </p>
       <div class="btn-row">
         <a href="#radar" class="btn primary">Go Space Radar</a>
@@ -204,15 +219,38 @@
 
     <!-- SPACE RADAR -->
     <section id="radar">
-      <img src="img/radar-sources.jpeg" alt="Space Radar News and Events Sources" style="width:100%; border-radius:12px; border:1px solid var(--border); margin-bottom:1.5rem; display:block;">
       <div class="section-header">
         <h2>Space Radar</h2>
-        <p id="radar-meta">Loading bi-weekly summary...</p>
+        <p id="radar-meta">Loading archive...</p>
       </div>
 
-      <div style="display:flex; gap:0.6rem; flex-wrap:wrap; margin-bottom:1.25rem;">
-        <button class="radar-tab btn primary" data-cat="noticias">News</button>
-        <button class="radar-tab btn" data-cat="eventos">Events</button>
+      <img src="img/radar-sources.jpg" alt="Space Radar" style="width:100%; border-radius:12px; border:1px solid var(--border); margin-bottom:1.5rem; display:block;">
+
+      <div class="radar-controls">
+        <div class="filter-group">
+          <button class="radar-tab btn primary" data-cat="noticias">News</button>
+          <button class="radar-tab btn" data-cat="eventos">Events</button>
+        </div>
+        <div class="filter-group">
+          <select id="year-filter" class="filter-select" aria-label="Filter by year">
+            <option value="all">All Years</option>
+          </select>
+          <select id="month-filter" class="filter-select" aria-label="Filter by month">
+            <option value="all">All Months</option>
+            <option value="01">January</option>
+            <option value="02">February</option>
+            <option value="03">March</option>
+            <option value="04">April</option>
+            <option value="05">May</option>
+            <option value="06">June</option>
+            <option value="07">July</option>
+            <option value="08">August</option>
+            <option value="09">September</option>
+            <option value="10">October</option>
+            <option value="11">November</option>
+            <option value="12">December</option>
+          </select>
+        </div>
       </div>
 
       <div id="radar-list" class="grid"></div>
@@ -222,7 +260,6 @@
     <section id="contacto">
       <div class="section-header">
         <h2>Contact</h2>
-        <p>Feel free to reach out via email.</p>
       </div>
       <div class="btn-row">
         <a href="mailto:marcos.perez@aee.gob.es" class="btn">marcos.perez@aee.gob.es</a>
@@ -232,20 +269,47 @@
   </main>
 
   <footer class="container">
-    <span>© 2026 Marcos Pérez · Space</span>
+    <span>© 2026 Space and Communications</span>
     <span>Hosted on GitHub Pages</span>
   </footer>
 
   <script>
     let radarData = null;
+    let currentCat = "noticias";
 
-    function renderRadarCategory(cat) {
+    function populateYears() {
+      const yearSelect = document.getElementById("year-filter");
+      const allItems = [
+        ...(radarData?.items?.noticias || []),
+        ...(radarData?.items?.eventos || [])
+      ];
+      const years = [...new Set(
+        allItems.map(i => i.year || (i.date ? i.date.slice(0, 4) : null)).filter(Boolean)
+      )].sort().reverse();
+
+      yearSelect.innerHTML = `<option value="all">All Years</option>` +
+        years.map(y => `<option value="${y}">${y}</option>`).join("");
+    }
+
+    function renderRadar() {
       const list = document.getElementById("radar-list");
-      const items = radarData?.items?.[cat] || [];
+      const selectedYear = document.getElementById("year-filter").value;
+      const selectedMonth = document.getElementById("month-filter").value;
+      const rawItems = radarData?.items?.[currentCat] || [];
+
+      const items = rawItems.filter(item => {
+        const y = item.year || (item.date ? item.date.slice(0, 4) : "");
+        const m = item.month || (item.date ? item.date.slice(5, 7) : "");
+        const matchYear = selectedYear === "all" || y === selectedYear;
+        const matchMonth = selectedMonth === "all" || m === selectedMonth;
+        return matchYear && matchMonth;
+      });
+
       if (!items.length) {
-        list.innerHTML = `<article class="card"><p>No items found in this category for the last 15 days.</p></article>`;
+        list.innerHTML = `<article class="card"><p>No matching items found for the selected filters.</p></article>`;
         return;
       }
+
       list.innerHTML = items.map(item => `
         <article class="card">
           <span class="card-meta">${item.region} · ${item.source} · ${item.date}</span>
@@ -259,17 +323,22 @@
       btn.addEventListener("click", () => {
         document.querySelectorAll(".radar-tab").forEach(b => b.classList.remove("primary"));
         btn.classList.add("primary");
-        renderRadarCategory(btn.dataset.cat);
+        currentCat = btn.dataset.cat;
+        renderRadar();
       });
     });
+
+    document.getElementById("year-filter").addEventListener("change", renderRadar);
+    document.getElementById("month-filter").addEventListener("change", renderRadar);
 
     fetch("data/radar.json")
       .then(r => r.json())
       .then(data => {
         radarData = data;
         document.getElementById("radar-meta").textContent =
-          `Updated: ${data.updated_at} (Last 15 days)`;
-        renderRadarCategory("noticias");
+          `Updated: ${data.updated_at} (${data.period})`;
+        populateYears();
+        renderRadar();
       })
       .catch(() => {
         document.getElementById("radar-meta").textContent =
